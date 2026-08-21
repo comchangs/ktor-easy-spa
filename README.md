@@ -1,3 +1,5 @@
+
+
 # ktor-easy-spa
 A feature of ktor for setting up single page application like Angular, React and so on
 
@@ -5,8 +7,10 @@ A feature of ktor for setting up single page application like Angular, React and
 
 ## Setting
 ### Gradle Kotlin DSL
-```groovy
-compile("work.jeong.murry.ktor.features:ktor-easy-spa:1.0.1")
+```kotlin
+dependencies {
+    implementation("work.jeong.murry.ktor.features:ktor-easy-spa:1.0.1")
+}
 ```
 
 ### Maven
